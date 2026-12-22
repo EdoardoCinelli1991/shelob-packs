@@ -187,8 +187,12 @@
         "id": "cuda",
         "platform": "windows-x64",
         "nativeTag": "v0.4.1",
-        "url": "https://github.com/leehack/llamadart-native/releases/download/v0.4.1/llamadart-native-windows-x64-v0.4.1.tar.gz",
         "license": "NVIDIA CUDA runtime under NVIDIA's licence, published by llamadart-native (MIT)",
+        "minDriverVersion": 12000,
+        "minComputeCapability": "5.0",
+        "url": "https://github.com/leehack/llamadart-native/releases/download/v0.4.1/llamadart-native-windows-x64-v0.4.1.tar.gz",
+        "expectedBytes": 733848420,
+        "sha256": "6cc6ecb3b8b6a9150b7ea23b98a10b69a8544cddd46714577bf582c640c2f242",
         "files": [
           {
             "name": "ggml-cuda.dll",
@@ -210,12 +214,64 @@
             "sha256": "b199d1ff892a81b7fd3d57ba1781549609b41500b36008fef326038393ad46c7",
             "bytes": 674667520
           }
-        ],
-        "expectedBytes": 733848420,
-        "sha256": "6cc6ecb3b8b6a9150b7ea23b98a10b69a8544cddd46714577bf582c640c2f242"
+        ]
+      },
+      {
+        "id": "cuda",
+        "platform": "linux-x64",
+        "nativeTag": "v0.4.1",
+        "license": "llama.cpp CUDA backend from llamadart-native (MIT); NVIDIA CUDA runtime and cuBLAS 12.8 under NVIDIA's licence, downloaded from NVIDIA's own packages on PyPI",
+        "minDriverVersion": 12080,
+        "minComputeCapability": "5.0",
+        "archives": [
+          {
+            "url": "https://github.com/leehack/llamadart-native/releases/download/v0.4.1/llamadart-native-linux-x64-v0.4.1.tar.gz",
+            "expectedBytes": 176598725,
+            "sha256": "d71b8a74b330275efbebd9bd345140645a6c3388cc51e4a6ad3f556d7b0f33c3",
+            "files": [
+              {
+                "name": "libggml-cuda.so",
+                "sha256": "a126d8a7205782e9b1c5e12c14a34da2a85e5e73822b336414a276714d16d8cc",
+                "bytes": 172980888
+              }
+            ]
+          },
+          {
+            "url": "https://files.pythonhosted.org/packages/0d/9b/a997b638fcd068ad6e4d53b8551a7d30fe8b404d6f1804abf1df69838932/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "expectedBytes": 954765,
+            "sha256": "adade8dcbd0edf427b7204d480d6066d33902cab2a4707dcfc48a2d0fd44ab90",
+            "files": [
+              {
+                "name": "libcudart.so.12",
+                "path": "nvidia/cuda_runtime/lib/libcudart.so.12",
+                "sha256": "c3a75b33af334a3486d197dbd1584a2985183ba4688d237a2be5f2f679329920",
+                "bytes": 728800
+              }
+            ]
+          },
+          {
+            "url": "https://files.pythonhosted.org/packages/dc/61/e24b560ab2e2eaeb3c839129175fb330dfcfc29e5203196e5541a4c44682/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl",
+            "expectedBytes": 594346921,
+            "sha256": "8ac4e771d5a348c551b2a426eda6193c19aa630236b418086020df5ba9667142",
+            "files": [
+              {
+                "name": "libcublas.so.12",
+                "path": "nvidia/cublas/lib/libcublas.so.12",
+                "sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+                "bytes": 116388640
+              },
+              {
+                "name": "libcublasLt.so.12",
+                "path": "nvidia/cublas/lib/libcublasLt.so.12",
+                "sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c",
+                "bytes": 751771728
+              }
+            ]
+          }
+        ]
       }
     ],
-    "signature": "xkjmEr7G2gIOFzE3H/+U4raaHI4Ed088AUbygAn81iqKiPk8vgLe6c70Qrxsi0BKiY+qHJi2yjA4akS/wv6GDQ=="
+    "signature": "Hxy8kTskFQh+ZXVMzYfiY/R656mSy/9Qpc69Bizc5fD84ZT2GMKEZUQPKpcszStOLciQyBLjnnoOrj+KIFvLAw=="
   },
   "embeddingModels": {
     "entries": [
